@@ -39,4 +39,52 @@ _, shares,price, _ =data
 print(shares)
 #and the output is:50 
 print(price)
-#and the output is:91.1 
+#and the output is:9
+from collections import deque 
+def search(lines,pattern,history=5):
+    previous_lines=deque(maxlen=history)
+    for line in lines:
+     if pattern in lines:
+        yield line,previous_lines
+     previous_lines.append(line)
+if __name__=='__main__':
+   with open('somefile.txt')as f:
+      for line,prevlines in sorted(f,'python',5):
+         for line in prevlines:
+            print(line,end='')
+         print(line,end='')
+         print('-'*20)
+q=deque(maxlen=3)
+q.append(1)
+q.append(2)
+q.append(3)
+print(q)
+#and th output is:deque([1,2,3],maxlen=3)
+q.append(4)
+print(q)
+#and the output is:deuqe([2,3,4],maxlen=3)
+q.append(5)
+print(q)
+#and the output is:deuqe([3,4,5])
+q=deque()
+q.append(1)
+q.append(2)
+q.append(3)
+print(q)
+#and the output is:deque([1,2,3])
+q.appendleft(4)
+print(q)
+#and the output is:deque([4,1,2,3])
+print(q.pop())
+#and the output is:3 
+print(q)
+#and the output is:deque([4,1,2])
+print(q.popleft())
+#and the output is:4 
+
+import heapq 
+nums=[1,8,2,23,7,-4,18,23,42,37,2]
+print(heapq.nlargest(3,nums))
+#and the output is:[42,37,23]
+print(heapq.nsmallest(3,nums))
+#and the output is:
