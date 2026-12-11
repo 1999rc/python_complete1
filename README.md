@@ -2,6 +2,9 @@
 
 Python practice files from learning journey.
 
-"Star if useful"
 
-## 
+
+## what's inside 
+- `unpack.py`: tuple unpacking with examples
+
+⭐Star this repo if find it useful
