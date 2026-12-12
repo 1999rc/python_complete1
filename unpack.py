@@ -88,3 +88,8 @@ print(heapq.nlargest(3,nums))
 #and the output is:[42,37,23]
 print(heapq.nsmallest(3,nums))
 #and the output is:
+portfolio=[
+   {'name':'IBM','shares':100,'price':91.1},
+   {'name':'AAPL','shares':50,'price':543.22},
+   {'name':'FB','shares':200,'price':31.}
+]
