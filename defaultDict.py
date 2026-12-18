@@ -51,4 +51,30 @@ for date , items in groupby(rows,key=itemgetter('date')):
     print(date)
     for i in items:
         print(' ',i)
-        
+from collections import defaultDict 
+rows_by_date=defaultDict(list)
+for row in rows:
+    rows_by_date[row['date']].append(row)
+for r in rows_by_date['07/01/2012']:
+    print(r)
+'''
+and the output is:
+{'date':'07/01/2012','address':'5412 N clark'}
+{'date':'07/01/2012','address':'4801 N Broadway'}
+'''
+my_list=[1,4,-5,10,-7,2,3,-1]
+print([n for n in my_list if n < 0])
+#and the output is:[-5,-7,-1]
+pos=(n for n in my_list if n >0)
+print(pos)
+#and the output is:<generator object <genxpr at 0x1006a0eb0>
+for x in pos:
+    print(x)
+"""
+and the output is:
+1
+4 
+10 
+2 
+3 
+"""
