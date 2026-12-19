@@ -78,3 +78,41 @@ and the output is:
 2 
 3 
 """
+values=['1','2','-3','-','4','N/A','5']
+def is_int(val):
+    try:
+        x=int(val)
+        return True 
+    except ValueError:
+        return False 
+ivals=list(filter(is_int,values))
+print(ivals)
+#and the output is:['1','2','-3','4',5']
+my_list=[1,4,-5,10,-7,2,3,-1]
+import math 
+print([math.sqrt(n)for n in my_list if n > 0])
+#and the output is:
+#[1.0,2.0,3.1622776601683795,1.4142135623730951,1.7320508075688772]
+clipp_neg=[n if n >0 else 0 for n in my_list]
+print(clipp_neg)
+#and the output is:
+#[1,4,0,10,0,2,3,0]
+clip_pos=[n if n < 0 else 0 for n in my_list]
+print(clip_pos)
+#and the output is:[0,0,-5,-7,0,0,-1]
+address=[
+    '5412 N clark',
+    '5148 N clark',
+    '5800 E 58TH',
+    '2122 N clark',
+    '5645 N ravenswood',
+    '1060 W addition',
+    '4801 N broadway',
+    '1039 W granville',
+]
+counts=[0,3,10,4,1,7,6,1]
+from itertools import compress 
+more5=[n > 5 for n in counts]
+print(more5)
+#and the output is:
+#[Flase,False,True,False,Flase,True,True,False]
